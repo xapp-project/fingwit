@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2025-11-19 16:04+0000\n"
-"PO-Revision-Date: 2026-11-05 14:43+0000\n"
+"PO-Revision-Date: 2026-12-11 21:14+0000\n"
 "Last-Translator: Moo <hazap@hotmail.com>\n"
 "Language-Team: Lithuanian <lt@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: data/fingwit.desktop.in:3 fingwit:81 data/fingwit/fingwit.ui.h:9
 msgid "Fingerprints"
@@ -81,7 +81,7 @@ msgstr "Apie"
 
 #: fingwit:107
 msgid "Quit"
-msgstr ""
+msgstr "Išeiti"
 
 #: fingwit:275
 msgid "Place your finger on the scanner..."
@@ -94,7 +94,7 @@ msgstr "Puiku! Jūsų piršto atspaudas buvo sėkmingai įrašytas."
 #: fingwit:299
 #, python-format
 msgid "Good scan (%d so far)! Do it again..."
-msgstr ""
+msgstr "Gerai nuskenuota (jau %d)! Atlikite tai dar kartą..."
 
 #: fingwit:302
 msgid "Try again..."
@@ -118,7 +118,7 @@ msgstr "Įvyko nežinoma klaida."
 
 #: data/fingwit/fingwit.ui.h:1
 msgid "No fingerprint reader detected"
-msgstr ""
+msgstr "Neaptiktas joks piršto atspaudo skaitlys"
 
 #: data/fingwit/fingwit.ui.h:2
 msgid "Fingerprint authentication disabled"
