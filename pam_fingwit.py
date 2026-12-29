@@ -217,11 +217,11 @@ def pam_sm_acct_mgmt(pamh, flags, argv):
 
 if __name__ == "__main__":
     # Check if we're being called by PAM C wrapper
-    if len(sys.argv) >= 4 and sys.argv[1] == '--pam':
+    if len(sys.argv) >= 4 and sys.argv[2] == '--pam':
         # Called by C wrapper: python3 -I script.py --pam user service [pam_args...]
-        user = sys.argv[2]
-        service = sys.argv[3]
-        pam_args = sys.argv[4:]
+        user = sys.argv[3]
+        service = sys.argv[4]
+        pam_args = sys.argv[5:]
         
         # Set environment for consistency
         os.environ['PAM_USER'] = user
